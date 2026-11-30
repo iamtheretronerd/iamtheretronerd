@@ -25,7 +25,7 @@ hemang@retronerd:~$ █
 
 ### $\color{#c5ff4a}{\textsf{I build AI-powered apps, terminal tools, and weird hardware hacks.}}$
 
-**[hemang.vercel.app](https://hemang.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/hemang)** &nbsp;·&nbsp; **[X / Twitter](https://twitter.com/iamtheretronerd)** &nbsp;·&nbsp; **[hemang@duck.com](mailto:hemang@duck.com)**
+**[hemang.vercel.app](https://hemang.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/hemang)** &nbsp;·&nbsp; **[X / Twitter](https://x.com/muruganhemang)** &nbsp;·&nbsp; **[hemang@duck.com](mailto:hemang@duck.com)**
 
 </div>
 
