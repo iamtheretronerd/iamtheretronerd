@@ -1,5 +1,44 @@
-<div align="center">
-  <a href="https://hemang.vercel.app">
-    <img src="./assets/profile.svg" alt="Hemang Murugan (@iamtheretronerd): ASCII portrait, GitHub stats, top languages and tech stack" width="100%">
-  </a>
-</div>
+# Hemang Murugan
+
+`@iamtheretronerd`
+
+```text
+@@@@@@@@%%%%%%%%@@@@@@%#*%@@%%@@@@@@@@
+@@@@@@@@@@@%%%%%%@@@%%#+#%%%%%@@@@@@@@
+@@@@@@@@@@@@@@@@@@%#+=-*##%%%%@@@@@@@@
+@@@@@@@@@@@@@@#=-:......:=*#%%%%%%%@@@
+@@@@@@@@@@@@%+.       .....:+%#%%%%@@@   ─ iamtheretronerd@github ─────────────────────
+@@@@@@@@@@@%=           .....:#%%%@@@@   . Uptime: .......... 7 years, 5 months, 3 days
+%%%%%@@@@%%:..         . .  ..-*#%%%%%   . Languages: .... Shell, Kotlin, JavaScript, …
+@@@@@@@@@@*:   :-:    .       .:#%@@@@
+@@@@@@@@@@%-:::--::::-:.        -%%%%%   ─ Contact ────────────────────────────────────
+%%%%%@@@@@%+----::------:      .#%%%%@   . Website: ................. hemang.vercel.app
+#%%%%%%%%%%%*-:=+=-:---=--:    *@@@@@@   . GitHub: ......... github.com/iamtheretronerd
+#%%%%%%%@@@@%===--==--====.   =@@@@@@@
+%%%%%%%%%%%%@#=====---:--:  +@@@@@@@@@   ─ GitHub Stats ───────────────────────────────
+%%%%%%%%%%#***-:....::----=%%@@%%%%%%%   . Repos: ......... 32 | . Stars: .......... 3
+@@@%%%#*=--::---:::::--==-+**%%%@@@@@@   . Commits: .... 1,030 | . Followers: ...... 1
++-:==------::-=------====. .::-*%@@@@@
+.:----::::::..:-=------=+-.   :=**#*+%
+::::::::::::::..::----=-::..   .:=++*=
+:.:.:.::::::::.:.......::::.      :+*-
+```
+
+```text
+[ TOP LANGUAGES ]
+
+JavaScript  ████████████████░░░░░░░░░░░░░░░░░░░░░░░░  39%
+CSS         █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  23%
+HTML        █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  23%
+Shell       ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   9%
+TypeScript  ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   6%
+```
+
+```text
+[ TECHNOLOGIES & SKILLS ]
+
+JavaScript  ·  TypeScript  ·  HTML  ·  CSS
+Python  ·  Rust  ·  Go  ·  C++
+```
+
+[hemang.vercel.app](https://hemang.vercel.app) · [github.com/iamtheretronerd](https://github.com/iamtheretronerd)
